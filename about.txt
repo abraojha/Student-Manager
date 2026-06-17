@@ -1,0 +1,9 @@
+Conditions
+loops
+dictionery 
+
+Teacher:
+1. Add students with their marks.
+2. View all students
+3. Check result
+4. Exit() 
